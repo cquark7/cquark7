@@ -1,28 +1,27 @@
-# Hi there, I'm Deepankar 👋
+# Deepankar Sharma
 
-I'm a software engineer from India. I work on backend systems, data pipelines, and developer tools. I like finding the actual bottleneck, working out whether we need more infrastructure, and simplifying things where we can.
+> Senior Systems & Full-Stack Engineer based in India 🇮🇳
 
-❤️ Outside work: table tennis, badminton, and the occasional internet rabbit hole.
+I build backend systems, data pipelines, and developer tools with Python, Go, Rust, TypeScript and Postgres. I'd rather fix the actual bottleneck than scale the bill: collapsing single-tenant sprawl into multi-tenant systems, tuning slow database paths by orders of magnitude, and keeping architectures simple enough to debug at 2 AM.
 
-## 🤖 Working with agents
+Lately, I've been focused on making AI-assisted engineering actually hold up in production: context engineering, agent harnesses, least-privilege tooling, and cloud sandboxes that keep velocity high without drowning teams in unreviewable code.
 
-I work with coding agents and build tooling around them, including context inspection, local secret redaction, and recovery when integrations fail.
+## Principles
 
-Much of that is harness engineering: task scope, context, tool permissions, and feedback from tests. More context can add cost and latency without helping; some steps are better handled by ordinary code than another model call.
+- **Code is cheap now; clarity is the bottleneck.** Agents make writing code trivial, which makes small diffs, clean boundaries, and long-term maintainability the actual job.
+- **Tokens are a cost metric, not an output metric.** Burning API spend on bloated diffs isn't leverage. Real craft is tight scoping, context hygiene, cache awareness, routing work to fast cheap models when flagships are overkill, and knowing when plain code beats a model call.
+- **Context engineering beats prompt tricks.** Living component docs that capture *business intent and design trade-offs* (not facts already obvious from code), paired with crisp repo rules, do more than any clever prompt.
+- **Test the failure mode, not just the fix.** Generated code and generated tests often share the same wrong assumption. For bug fixes, the regression test should fail on the old code before it passes on the patch.
 
-Agents can handle more implementation, but I still need to decide whether the design fits, how it should run, and what the change could break.
+## Workbench: [tivr.dev](https://tivr.dev)
 
-Shipping faster makes regression checks more important. I keep changes small enough to review, test existing behavior and failure paths, and check generated tests as well as generated code—they can share the same wrong assumption. For bug fixes, I want the regression test to fail on the old code, not just pass on the fix.
+My independent suite of local-first browser utilities: SQL over CSV/JSON/Parquet via DuckDB-WASM, weighted text diffs, JSON repair, on-device AI image tools, a Rust-based Python playground, and more.
 
-## 🧰 From my workbench to yours
+Everything runs locally with WebAssembly and Web Workers. Zero uploads, zero signups, zero ads, and backed by automated checks for module boundaries, security, and payload budgets.
 
-**[tivr.dev](https://tivr.dev)** is my collection of browser tools for those small, everyday tasks: formatting JSON, comparing text, querying Parquet files, or cleaning up an image.
+**[Open tivr.dev →](https://tivr.dev)**
 
-The tools process your inputs in your browser, so they stay on your device. No signup, no ads, no uploading a file just to get a quick thing done.
-
-**[Open the workbench →](https://tivr.dev)**
-
-## 💻 Tools I reach for
+## Tools I reach for
 
 <table align="center">
   <tr>
@@ -137,11 +136,6 @@ The tools process your inputs in your browser, so they stay on your device. No s
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cquark7/cquark7/output/github-contribution-grid-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/cquark7/cquark7/output/github-contribution-grid-snake.svg" alt="A snake making its way through my GitHub contributions" />
-</picture>
-
 ### ✍️ Random Dev Quote
 
 <img src="https://quotes-github-readme.vercel.app/api?type=vertical&theme=radical&border=true" alt="Random developer quote" />
@@ -156,6 +150,8 @@ The tools process your inputs in your browser, so they stay on your device. No s
 
 ---
 
-🤝 Always happy to talk about system design, infrastructure trade-offs, getting more out of agents, or your latest rabbit hole.
+Outside work: table tennis, badminton, and the occasional internet rabbit hole.
+
+Always happy to talk about system design, infrastructure trade-offs, harness engineering, or model economics.
 
 [Website](https://me.tivr.dev) · [LinkedIn](https://www.linkedin.com/in/deepankar-sharma/) · [Twitter](https://twitter.com/geeky_lad/) · [Email](mailto:hello@tivr.dev)
